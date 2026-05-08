@@ -231,6 +231,7 @@ a {
 
 .badges {
     display: flex;
+    flex-wrap: wrap;
     gap: 1rem;
     margin-bottom: 1.5rem;
 }
@@ -1065,40 +1066,33 @@ footer {
 }
 
 @media (max-width: 768px) {
-    .navbar {
-        padding: 0.5rem 1rem;
-        margin: 0.5rem;
+    .nav-links {
+        display: none;
     }
-    
+
+    .navbar {
+        padding: 0.75rem 1rem;
+    }
+
     .navbar .btn {
         padding: 0.5rem 1rem;
         font-size: 0.85rem;
     }
-    
-    .logo {
-        font-size: 0.95rem;
-    }
 
-    .nav-links {
-        display: none;
-    }
-    
     .hero-title {
         font-size: 2.5rem;
     }
 
-    .badges {
-        flex-wrap: wrap;
+    h2 {
+        font-size: 2rem;
+    }
+
+    section {
+        padding: 3rem 1.25rem;
     }
 
     .hero-actions {
         flex-direction: column;
-        width: 100%;
-    }
-
-    .hero-actions .btn {
-        width: 100%;
-        text-align: center;
     }
     
     .stats-grid, .pain-grid, .comparison-grid {
